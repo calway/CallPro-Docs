@@ -16,7 +16,7 @@ We introduceren een nieuwe manier van terugbel tijdschema's waarbij voor elke da
 
 ![terugbeltijdexpressie](media/v5.1.0-terugbeltijdexpressie.png)
 
-Het nieuwe terugbel rooster sectie bevat dezelfde mogelijkheden als het oude venster -- de rood onlijnde delen -- alleen met veel meer mogelijkheden.
+Het nieuwe terugbel rooster sectie bevat dezelfde mogelijkheden als het oude venster -- de rood omlijnde delen -- alleen met veel meer mogelijkheden.
 
 Door meerdere regels te maken kunnen verschillende tijdsbegrenzingen voor verschillende dagen worden gemaakt. Nog eenvoudiger kan dit worden ingesteld door de calendar button achter **Wijzigen** te drukken. Nu kan in een grid layout per half uur worden ingesteld of er gebeld kan worden (inroosteren) of niet (Blokkeren).
 
