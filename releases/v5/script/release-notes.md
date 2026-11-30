@@ -4,6 +4,12 @@ Dit zijn de Release Notes voor de Scriptmodule. Release Notes voor de overige on
 <br/>
 
 ***
+## v5.1.1 - 2026-11-30
+### New
+- Verbeterde weergave als de dialer probeert een belopdracht met een leeg telefoonnumemr te bellen. Voorheen werd alleen gezegd "Call failure" nu staat er een extra uitleg over de reden bij, w.o. een leeg telefoonnummer veld
+- Extra optie in het Help menu voor `Herstel window posities` om alle popup venster locaties te herstellen naar de default locatie. Dit is een herstel optie voor het geval gebruikers vensters op andere monitoren hebben verplaatst die nu niet meer zijn aangesloten. CallPro probeert dit automatisch te herkennen, maar voor het geval dit toch niet werkt kan deze functie uitkomst bieden.
+
+***
 ## v5.1.0 - 2026-08-17
 ### New
 - In de Maandoverzicht calendar kunnen nu ook weeknummers worden afgebeeld.
