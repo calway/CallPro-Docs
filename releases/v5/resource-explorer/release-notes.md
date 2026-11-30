@@ -4,6 +4,37 @@ Dit zijn de Release Notes voor de Resource Explorer. Release Notes voor de overi
 <br/>
 
 ***
+## v5.1.2 - 2026-11-30
+### Fixed
+- Bij het instellen van rechten op resources werden de instellingen niet correct bewaard. Via het control panel en de security role kon wel een resource worden gekoppeld. Met deze update is het direct rechten toekenne op de resource weer functioneel.
+
+### Changed
+- In de resource lijst kun je op resource koppelingen met <kbd>Alt+Dubbelklik</kbd> of <kbd>Alt+Enter</kbd> direct de eigenschappen van de resource openen. Dit is hetzelfde als <kbd>right-click</kbd> op de koppeling en de keuze `Resource Eigenschappen` in het context-menu alleen sneller.
+
+### New
+- Bij het exporteren van een bellijst kan nu ook als uitvoer json worden gebruikt. Omdat dit een gestructureerd data formaat is kan bij dit formaat ook worden aangegeven dat de belpogingen moeten worden geexporteerd. 
+![export json instellingen](media/5.1.2-export-json-settings.png)
+
+Van de belpoging worden een aantal vaste velden geexporteerd. Er kan worden aangegeven of geen, alle of een beperkt aantal belpogingen moet worden geexporteerd. 
+
+|  |  | 
+| -- | -- |
+| * Sys_calllistid | * Sys_calllistname |
+| * Sys_callstatusid | * Sys_callstatusname |
+| * Sys_callstatusdatetime | * Sys_attemptid |
+| * Sys_campaignid | * Sys_campaignname |
+| * Sys_clentryid | * Sys_callagentid |
+| * Sys_callagentname | * Sys_entrynote |
+| * Sys_attemptnr | * Sys_telnr |
+| * Sys_cli | * Sys_dialmode |
+| * Sys_trunkid | * Sys_waitbegindatetime |
+| * Sys_callsetupdatetime | * Sys_callbegindatetime |
+| * Sys_callwrapupdatetime | * Sys_callenddatetime |
+| * Sys_righttoobjectstatus |
+
+> Dit is een experimentele feature, bij vragen of aanvullende wensen laat het ons weten.
+
+***
 ## v5.1.1 - 2026-09-24
 ### Fixed
 - Het automatisch verversen van de Rapportages werkte niet. De weergave werd wel vernieuwd, maar geen nieuwe data werd opgehaald. Dat is in deze release opgelost.
