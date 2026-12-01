@@ -46,7 +46,7 @@ De waarde voor de Authorization header kan worden gemaakt voor eerst naar de cal
 
 ![](images/swagger-logon.png)
 
-Druk dan op "Try it out!" en de logon wordt uitgevoerd. Als dit lukt wordt een "token" weergegeven. Kopieer die waarde in een variabele "apikey" van type memo bij de betreffende account. Nu kan de api met deze apikey inloggen als de betreffende user en heeft dien rechten. Deze account moet rechten hebben om nieuwe belopdrahcten te maken voor de gekozen bellijst.
+Druk dan op "Try it out!" en de logon wordt uitgevoerd. Als dit lukt wordt een "token" weergegeven. Kopieer die waarde in een variabele "apikey" van type memo bij de betreffende account. Nu kan de api met deze apikey inloggen als de betreffende user en heeft dien rechten. Deze account moet rechten hebben om nieuwe belopdrachten te maken voor de gekozen bellijst.
 
 ![](images/logon-response.png)
 

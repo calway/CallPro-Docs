@@ -387,7 +387,7 @@ objecten worden ondersteund:
 
 Sommige objecten zijn afhankelijk van de context waarin ze worden
 gebruikt. Bijvoorbeeld script_sys_oagent_name Geeft de naam van de
-agent dis is ingelogd. Terwijl script_sys_oentry_ocallbackagent_name
+agent die is ingelogd. Terwijl script_sys_oentry_ocallbackagent_name
 de naam geeft van de agent die op de huidige belopdracht staat ingesteld
 als terugbelagent.
 

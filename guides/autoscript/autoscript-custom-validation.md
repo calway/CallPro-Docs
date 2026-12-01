@@ -73,7 +73,7 @@ uitgelezen en gebruikt.
 </tr>
 <tr>
 <td>code</td>
-<td>Dit is de code van de belopdrachtstatus die de agent heeft geklikt om af te coderen. Wij hanteren standaard een 3-cijferige code bij de belopdrachtstatussen maar de waard edie je hier gebruikt is de waarde die bij de belopdrachtstatus is vastgelegd.</td>
+<td>Dit is de code van de belopdrachtstatus die de agent heeft geklikt om af te coderen. Wij hanteren standaard een 3-cijferige code bij de belopdrachtstatussen maar de waard die je hier gebruikt is de waarde die bij de belopdrachtstatus is vastgelegd.</td>
 </tr>
 <tr>
 <td>logicalcategory</td>
@@ -106,11 +106,11 @@ uitgelezen en gebruikt.
 </tr>
 <tr>
 <td>mincallbackexpr</td>
-<td>Als callbackexpr maar nu voor de betrefende parameter</td>
+<td>Als callbackexpr maar nu voor de betreffende parameter</td>
 </tr>
 <tr>
 <td>maxcallbackexpr</td>
-<td>Als callbackexpr maar nu voor de betrefende parameter</td>
+<td>Als callbackexpr maar nu voor de betreffende parameter</td>
 </tr>
 <tr>
 <td>autoselect</td>

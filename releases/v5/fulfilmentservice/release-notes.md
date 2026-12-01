@@ -51,7 +51,7 @@ Dit zijn de Release Notes voor het Fulfilment service.  Release Notes voor de ov
 ```
 ### Fixed
 - De `\JS` parameter negeerde alle resultaten van parameters die ervoor werden uitgevoerd. Dat is hiermee opgelost.
-- In de webservice action is een extra tag toegevoegd om formdata te kunnen sturen. Sommige api's werken met een formdata blok, bijvoorbeeld om bestanden te uploaden en dat kan nu ook. Het is met deze methode niet mogelijk om complete formulieren te sturen, op dit moment wordt 1 data element ondersteunt. In plaats van een `<payload></payload>` moet dan een `<formdata></formdata>` tag worden gebruikt.
+- In de webservice action is een extra tag toegevoegd om formdata te kunnen sturen. Sommige api's werken met een formdata blok, bijvoorbeeld om bestanden te uploaden en dat kan nu ook. Het is met deze methode niet mogelijk om complete formulieren te sturen, op dit moment wordt 1 data element ondersteund. In plaats van een `<payload></payload>` moet dan een `<formdata></formdata>` tag worden gebruikt.
 
 ### Changed
 - **BREAKING** Voor actions die gebruik maken van templates is het opgeven van de source van de template nu verplicht. Zonder dit attribuut wordt ervan uitgegaan dat de template in de tag staat. 

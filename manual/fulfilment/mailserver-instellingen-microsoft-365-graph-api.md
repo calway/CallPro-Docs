@@ -34,5 +34,5 @@ Vervolg nu de volgende stappen om een app-only registratie af te ronden.
 * Selecteer nu **Grant admin consent for organisatienaam** en accepteer de consent dialoog.
 
 
-Geef nu de **Application (client) ID**, de **Directory (Tenant) ID** en de zojuist gemaakte **Client Secret** door aan het call center. Geef ook de email adressen van de mailboxen die gesynchroniseert moeten worden.
+Geef nu de **Application (client) ID**, de **Directory (Tenant) ID** en de zojuist gemaakte **Client Secret** door aan het call center. Geef ook de email adressen van de mailboxen die gesynchroniseerd moeten worden.
 > **Let op!** De Client Secret heeft een beperkte houdbaarheid en dient minimaal elke 24 maanden te worden vernieuwt, en aangeleverd aan het call center.

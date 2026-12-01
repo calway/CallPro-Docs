@@ -47,7 +47,7 @@ Bovenstaande instellingen configureren algemene toegang tot agenda's. Indien er 
 Verzamel deze gegevens en geef ze door aan het call center.
 * Op de **Overzicht** pagina staan de `Toepassings-id (client-id)`, en de `Map-id (tenant-id)` 
 * De eerder gemaakte `Client Secret Waarde`
-* De email adressen van de mailboxen die gesynchroniseert moeten worden.
+* De email adressen van de mailboxen die gesynchroniseerd moeten worden.
 
 > **Let op!** De Client Secret heeft een beperkte houdbaarheid en dient maximaal elke 24 maanden te worden vernieuwt, en aangeleverd aan het call center.
 

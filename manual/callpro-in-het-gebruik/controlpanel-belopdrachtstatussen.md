@@ -347,7 +347,7 @@ is is afwijken vanuit de software geen probleem.
 <td></td>
 <td>299</td>
 <td>Niet bereikbaar</td>
-<td>Functionele status voor slecht bereikbare adressen als geen gebruik wordt gemaakt van de belpogingbegrenzing. Deze status wordt via de Resource Explorer dan handmatig op de belodpracht ingesteld.</td>
+<td>Functionele status voor slecht bereikbare adressen als geen gebruik wordt gemaakt van de belpogingbegrenzing. Deze status wordt via de Resource Explorer dan handmatig op de belopdracht ingesteld.</td>
 </tr>
 <tr class="odd">
 <td>3</td>

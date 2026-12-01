@@ -51,4 +51,4 @@ Als bij de klant security policies actief zijn die het niet toestaan om `full_ac
 * Noteer de **Value** deze is later niet meer oproepbaar dus vergeet dit niet.
 
 
-Geef nu de **Application (client) ID**, de **Directory (Tenant) ID** en de zojuist gemaakte **Client Secret** door aan het call center. Geef ook de email adressen van de mailboxen die gesynchroniseert moeten worden.
+Geef nu de **Application (client) ID**, de **Directory (Tenant) ID** en de zojuist gemaakte **Client Secret** door aan het call center. Geef ook de email adressen van de mailboxen die gesynchroniseerd moeten worden.

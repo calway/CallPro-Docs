@@ -98,7 +98,7 @@ Er zijn legitieme situaties dat dit kan voorkomen maar het is beter om ene exten
 ***
 ## v4.3.337 (4.3.1) - 2018-03-08
 ### Added
-- Extra optie om bij het wijzigen van de status van een belopdracht (Wijzigen belodprachten) te kiezen welke belpoginge wordt bijgewerkt. Voorheen werd altijd de laatste belpoging aangepast, maar in sommige situaties, als de dialer al weer een belpoging heeft gedaan, moest een eerdere belpoging worden bijegwerkt om een correcte goed te kunnen doorvoeren. Nu kan zelf worden bepaalde welke belpoging moet worden aangepast.
+- Extra optie om bij het wijzigen van de status van een belopdracht (Wijzigen belopdrachten) te kiezen welke belpoginge wordt bijgewerkt. Voorheen werd altijd de laatste belpoging aangepast, maar in sommige situaties, als de dialer al weer een belpoging heeft gedaan, moest een eerdere belpoging worden bijegwerkt om een correcte goed te kunnen doorvoeren. Nu kan zelf worden bepaalde welke belpoging moet worden aangepast.
 ### Fixed
 - De teller NrOfNoReach werd niet op 0 gezet als er wel iemand bereikt was ( ie. een terugbellen of verwerktresultaat).
 - In de rapportage trad een fout op als bij een tijdkolom ene filter werd gebruikt op status. Er ontstond een illegale filter expressie waardoor geen resultaten werden gevonden.

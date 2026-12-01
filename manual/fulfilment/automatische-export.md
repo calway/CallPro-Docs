@@ -4,8 +4,8 @@ CallPro beschikt over een automatsiche export via de fulfilment module. Deze exp
 ## Maak een exportdefinitie
 Voor het exporteren is een een exportdefinitie nodig. Maak voor deze export een definitie met alleen de velden die gedeeld gaan worden met de opdrachtgever. Meestal wil je hier de **status**, **status datum** en een subset van de scriptvelden opnemen.
 
-Vervolgens koppel een exportfilter die bepaald welke belopdrachten worden geexporteert. Zonder filter worden elke keer *alle* belopdrachten uit de bellijst(en) geexporteerd. 
-Het is beter om bijvoorbeeld een filter te gebruiken die alleen de gewijzigde belopdrachten exporteert. De periode kan worden afgestemd op de periodiciteit van de batch, ie. `DAILY`, `WEEKLY` of `MONTHLY`. Optioneel kan ook nog extra worden gefiltert door bijvoorbeeld alleen bepaalde statussen in de export op te nemen. Denk hierbij aan een filter die alleen de **Afspraak** of **Informatie sturen** statussen exporteert.
+Vervolgens koppel een exportfilter die bepaalt welke belopdrachten worden geëxporteerd. Zonder filter worden elke keer *alle* belopdrachten uit de bellijst(en) geëxporteerd. 
+Het is beter om bijvoorbeeld een filter te gebruiken die alleen de gewijzigde belopdrachten exporteert. De periode kan worden afgestemd op de periodiciteit van de batch, ie. `DAILY`, `WEEKLY` of `MONTHLY`. Optioneel kan ook nog extra worden gefilterd door bijvoorbeeld alleen bepaalde statussen in de export op te nemen. Denk hierbij aan een filter die alleen de **Afspraak** of **Informatie sturen** statussen exporteert.
 
 ## Automatische export per campagne
 Om automatisch periodiek de belopdrachten Door op de campagne folder naar het tabblad variabelen te gaan 

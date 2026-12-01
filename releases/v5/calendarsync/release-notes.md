@@ -44,7 +44,7 @@ Dit zijn de Release Notes voor het CalendarSync Service. Release Notes voor de o
 
 ### Fixed
 *  Hoewel dit ook gezien kan worden al een `Change` vermelden we het onder `Fix` omdat het gebruik van unicode tekens in de Google afsrpaken resulteerde in een eindeloze reeks van wijzigingen in CallPro, die uiteindelijk geen effect hadden. Google afsrpaken hebben geregeld icoontjes (unicode karakters) maar Callpro (de database) ondersteunt niet het opslaan van deze tekens. Hierdoor kwamen deze tekens als `?` in de database en dat leverde weer problemen met het vergelijken van de CallPro waarde met de actuele waarde uit Google.
-Voorlopig verwijderen we de unicode karakters uit de Google afsrpaak voordat we deze verder gebruiken. Mocht het voor iemand essentieel zijn dat deze unicode karakters gebruikt kunen nworden en ook in CallPro zichtbaar worden laat ons dan de specifieke use-case weten dan kunnen wij nagaan of dit op de backlog moet komen voor ondersteuning.
+Voorlopig verwijderen we de unicode karakters uit de Google afspraak voordat we deze verder gebruiken. Mocht het voor iemand essentieel zijn dat deze unicode karakters gebruikt kunen nworden en ook in CallPro zichtbaar worden laat ons dan de specifieke use-case weten dan kunnen wij nagaan of dit op de backlog moet komen voor ondersteuning.
 
 *** 
 ## v5.0.14 - 2024-10-16
@@ -70,7 +70,7 @@ Voorlopig verwijderen we de unicode karakters uit de Google afsrpaak voordat we 
 *** 
 ## v5.0.10 - 2024-06-27
 ### Fixed
-- Exchange Teams meetings krijgen server-side een Teams link. Als CalendarSync een update doet van de afspraak, en we zetten opnieuw de Body van de afspraak dan verdwijnt de link. Als we nu een afsrpaak updaten die online is, dan werken we de Body niet meer bij. Hierdoor kun je scriptveld updates missen, maar dit voorkomt dat de Teams link verdwijnt.
+- Exchange Teams meetings krijgen server-side een Teams link. Als CalendarSync een update doet van de afspraak, en we zetten opnieuw de Body van de afspraak dan verdwijnt de link. Als we nu een afspraak updaten die online is, dan werken we de Body niet meer bij. Hierdoor kun je scriptveld updates missen, maar dit voorkomt dat de Teams link verdwijnt.
 
 *** 
 ## v5.0.9 - 2024-06-12
@@ -81,7 +81,7 @@ Voorlopig verwijderen we de unicode karakters uit de Google afsrpaak voordat we 
 
 ***
 ## v5.0.8 - 2024-05-06
-- Fix Exchange OAuth sync die geen Booking agenda's herkende waardoor tenants die dit gebruiken niet konden worden gesynchroniseert.
+- Fix Exchange OAuth sync die geen Booking agenda's herkende waardoor tenants die dit gebruiken niet konden worden gesynchroniseerd.
 
 ***
 ## v5.0.7 - 2024-04-25
@@ -91,7 +91,7 @@ Voorlopig verwijderen we de unicode karakters uit de Google afsrpaak voordat we 
 ***
 ## v5.0.6 - 2024-04-24
 ### Added
-- Afspraken werden altijd direct gesynchroniseert. Echter als een afspraak voor Fulfilment validatie in aanmerking komt wil je de synchronisatie uitstellen tot na deze validatie. Dit werkt voor zowel Microsoft Exchange, Microsoft 365 Graph API als voor de Google API synchronisatie. Met deze update herkend de calendarsync dat een belopdracht nog wacht op validatie voor de afspraak, hiervoor wordt het speciale veld "EXP_APP" gebruik dat dan is gezet.
+- Afspraken werden altijd direct gesynchroniseerd. Echter als een afspraak voor Fulfilment validatie in aanmerking komt wil je de synchronisatie uitstellen tot na deze validatie. Dit werkt voor zowel Microsoft Exchange, Microsoft 365 Graph API als voor de Google API synchronisatie. Met deze update herkend de calendarsync dat een belopdracht nog wacht op validatie voor de afspraak, hiervoor wordt het speciale veld "EXP_APP" gebruik dat dan is gezet.
 
 ***
 ## v5.0.5 - 2024-02-08
@@ -106,7 +106,7 @@ Voorlopig verwijderen we de unicode karakters uit de Google afsrpaak voordat we 
 ***
 ## v5.0.2 - 2023-09-28
 ### Added
-- Toevoegen van het synchroniseren van herhalende afspraken die in Exchange worden gemaakt. Voor versie 5.0.2 werden deze herhalende afspraken uit Exchange **niet** naar CallPro gesynchroniseert doordat de EWS API gegevens niet compatibel waren met CallPro. De Microsoft 365 Graph API geeft deze gegevens veel beter terug waardoor het nu mogelijk is geworden om deze synchronisatie voor de Microsoft 365 Graph API koppeling toe te voegen.
+- Toevoegen van het synchroniseren van herhalende afspraken die in Exchange worden gemaakt. Voor versie 5.0.2 werden deze herhalende afspraken uit Exchange **niet** naar CallPro gesynchroniseerd doordat de EWS API gegevens niet compatibel waren met CallPro. De Microsoft 365 Graph API geeft deze gegevens veel beter terug waardoor het nu mogelijk is geworden om deze synchronisatie voor de Microsoft 365 Graph API koppeling toe te voegen.
 - Toevoegen van een optie om CallPro afspraken direct als Teams meeting aan te maken voor de Microsoft 365 Graph API koppeling. Op agenda nivuea kan een variabele `calendarsync.IsOnlineMeeting` worden gemaakt die op `TRUE` wordt gezet om aan te geven dat een Teams meeting gemaakt moet owrden. Hierbij kan ook gebruik worden gemaakt van scriptvelden zoals `%SCRIPT.AFSPRAAK_TYPE \IF"ONLINE"?TRUE:FALSE%` 
 - Toevoegen van de mogelijkheid om bij de afspraak meteen de prospect/lead/klant uit te nodigen door deze als `RequiredAttendee` of `OptionalAttendee` vast te leggen bij de afspraak. Hiervoor wordt het email adres van de prospect/lead uit de belopdracht gebruikt. Dit kan wordne ingesteld door de `calendarsync.RequiredAttendees` en/of `calendarsync.OptionalAttendees` variabele bij de Agenda in Callpro vast te leggen. Bijvoorbeeld als `%SCRIPT.NAME_EMAIL%` om het email adres van de contactpersoon te gebruiken. Deze optie is toegevoegd voor de Microsoft 365 Graph API koppeling.
 

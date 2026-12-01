@@ -64,7 +64,7 @@ Alignment van de tekst.
 <br/>L=links uitlijnen
 <br/>C of M=centreren
 <br/>R=rechts uitlijnen
-<br/>Character is het uitlijn tekens. Bijvoorbeeld een spatie ‘ ‘
+<br/>Character is het uitlijn teken. Bijvoorbeeld een spatie ‘ ‘
 <br/>Width is de lengte van het veld.
 <br/>\ALR 10 geeft een rechts uitgelijn veld van 10 posities waarbij het uitlijnteken een spatie is.
 </td>

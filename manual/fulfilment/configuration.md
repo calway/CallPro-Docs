@@ -67,7 +67,7 @@ Een logfile wordt altijd aangemaakt. Deze logfile kan optioneel worden gemaild n
 </errors>
 ```
 
-> **DEPRECATED**: In versies van de mergetool voor 5.0.0 was de syntax anders. Bij migratie dient deze instelling aangepast te worden omdat de oude syntax bij de opvolgende versie **niet** meer ondersteunt wordt. De oude syntax was:
+> **DEPRECATED**: In versies van de mergetool voor 5.0.0 was de syntax anders. Bij migratie dient deze instelling aangepast te worden omdat de oude syntax bij de opvolgende versie **niet** meer ondersteund wordt. De oude syntax was:
 
 ```xml
 <ErrorsMailTo>[email adres waar de log file naar to gemailt wordt]</ErrorsMailTo>
@@ -91,10 +91,10 @@ data source=<servername>;initial catalog=<databasename>;Application Name=CallPro
 * `db-user` is een geldige gebruiker op de server met toegang tot de database
 * `db-password` is het password van de gebruiker
 
-In deze connectie string kan optioneel een `querytimeout=30;` attribuut worden meegegeven (default waarde 30) die bepaald hoe lang een query mag duren vorodat deze is afgerond. Ook kan een connection timeout `connect timeout=60;` worden ingesteld die aangeeft hoe lang het verbinden met de database/server mag duren. Met name als gewerkt wordt met remote servers kan het nodig zijn deze waarden te verhogen. Voor lokaal gebruik zijn de defaults voldoende. 
+In deze connectie string kan optioneel een `querytimeout=30;` attribuut worden meegegeven (default waarde 30) die bepaalt hoe lang een query mag duren vorodat deze is afgerond. Ook kan een connection timeout `connect timeout=60;` worden ingesteld die aangeeft hoe lang het verbinden met de database/server mag duren. Met name als gewerkt wordt met remote servers kan het nodig zijn deze waarden te verhogen. Voor lokaal gebruik zijn de defaults voldoende. 
 > Let op: Wanneer de connectionstring naar een andere database wijst dan de CallPro database kan er geen gebruik worden gemaakt van resource acties.
 
-> **DEPRECATED**: In versies van de mergetool voor 5.0.0 was de tag anders. Bij migratie dient deze instelling aangepast te worden omdat de oude syntax bij de opvolgende versie **niet** meer ondersteunt wordt. De oude syntax was:
+> **DEPRECATED**: In versies van de mergetool voor 5.0.0 was de tag anders. Bij migratie dient deze instelling aangepast te worden omdat de oude syntax bij de opvolgende versie **niet** meer ondersteund wordt. De oude syntax was:
 
 ```xml
 <ConnectString>database connectionstring</ConnectString>

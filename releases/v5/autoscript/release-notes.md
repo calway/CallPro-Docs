@@ -106,7 +106,7 @@ Als we kijken naar het voorbeeld van [custom validation](../../../guides/autoscr
 *** 
 ## v5.0.16 - 2025-11-25
 ### BREAKING
-- Met deze versie van het autoscript wordt de oude IE11 MSHTML browser engine niet meer ondersteunt! Het is zover, we hebben nu async javascript functionaliteit gebruikt en het wordt te ingewikkeld om hiervoor onderscheidt te maken. Zorg ervoor dat op de Seats folder een variabele `WebView2Enabled` van type `boolean` met waarde `true` staat ingesteld zodat alle werkplekken de WebView2 (Chromium) engine gebruiken.
+- Met deze versie van het autoscript wordt de oude IE11 MSHTML browser engine niet meer ondersteund! Het is zover, we hebben nu async javascript functionaliteit gebruikt en het wordt te ingewikkeld om hiervoor onderscheidt te maken. Zorg ervoor dat op de Seats folder een variabele `WebView2Enabled` van type `boolean` met waarde `true` staat ingesteld zodat alle werkplekken de WebView2 (Chromium) engine gebruiken.
 
 ### Changed
 - Bij foutieve invoer van een email adres bij gebruik van de `@F(Email)` functie wordt nu ook een validatiecontrole toegevoegd bij het afcoderen. Voorheen werd een controle uitgevoerd als het veld werd verlaten, maar het bleek dat het nog steeds mogelijk was om af te coderen en deze foutieve invoer te negeren. Dat zou met deze aanpassing nu niet meer mogelijk moeten zijn.

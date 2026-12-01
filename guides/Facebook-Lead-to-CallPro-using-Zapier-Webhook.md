@@ -38,7 +38,7 @@ Kies hier bij Action Event voor "Custom request" en druk op "Continue".
 
 ![](images/facebook-instant-form-zapier-custom-request-3.png)
 
-Vul nu de Callpro API instellingen in, w.o. de custom URL waar de CallPro API op geschikbaar is 
+Vul nu de Callpro API instellingen in, w.o. de custom URL waar de CallPro API op beschikbaar is 
 en the apikey (Authorization header).
 
 Vul bij data het json bericht in dat naar de CalLpro API zal worden gestuurd. Hier kan 

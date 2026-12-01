@@ -57,7 +57,7 @@ Nu verschijnen de `Client ID` en `Client secret` die aan Calway gegeven moetne w
 
 
 # CallPro Agenda instelling
-Voor elke agenda die gesynchroniseert moet worden stel de Synchronisatie methode in op `Google calendar` en vul het email adres in bij `Gebruikersnaam`. Laat het `wachtwoord` veld leeg. Het systeeem stuurt nu een email naar het opgegeven email adres waar deze gebruiker een link heeft die geklikt moet worden om de configuratie te voltooien.
+Voor elke agenda die gesynchroniseerd moet worden stel de Synchronisatie methode in op `Google calendar` en vul het email adres in bij `Gebruikersnaam`. Laat het `wachtwoord` veld leeg. Het systeeem stuurt nu een email naar het opgegeven email adres waar deze gebruiker een link heeft die geklikt moet worden om de configuratie te voltooien.
 
 ![](media/ResourceExplorer-agenda-sync-settings.png)
 
@@ -70,7 +70,7 @@ De gebruiker die op de link klikt komt op een pagina die vervolgens de Google Lo
 
 ![](media/google-connect-1.png)
 
-Afhankelijk of er meerdere accounts zijn worden deze getoodn. Kies het account dat gesynchroniseert gaat worden met CallPro.
+Afhankelijk of er meerdere accounts zijn worden deze getoodn. Kies het account dat gesynchroniseerd gaat worden met CallPro.
 
 ![](media/google-connect-2.png)
 

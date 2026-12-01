@@ -7,7 +7,7 @@ Klik op de link in deze email om het autorisatie proces te starten.
 
 ![](./media/authorize/google-signin.png)
 
-Kies de account uit de lijst, of log in met de account waarmee de agenda moet worden gesynchroniseert. Het is van belang dat dit wel het email adres is dat aan het call center is doorgegeven. CallPro synchroniseert op basis van dat opgegeven email adres dus kies hier de zelfde account.
+Kies de account uit de lijst, of log in met de account waarmee de agenda moet worden gesynchroniseerd. Het is van belang dat dit wel het email adres is dat aan het call center is doorgegeven. CallPro synchroniseert op basis van dat opgegeven email adres dus kies hier de zelfde account.
 
 ![](./media/authorize/app-verify-status.png)
 
@@ -25,4 +25,4 @@ Nu wordt aangegeven welke rechten de App nodig heeft en vraagt. Gebruik de `Sele
 
 ![](./media/authorize/autorisatie-success.png)
 
-Als alles goed is verlopen volgt in de browser een simpele melding dat het is gelukt. Vanaf nu worden afspraken uit de Google Calendar naar CallPro gesynchroniseert, en worden toekomstige afspraken die in CallPro zijn gemaakt naar deze Google calendar gesynchroniseert.
+Als alles goed is verlopen volgt in de browser een simpele melding dat het is gelukt. Vanaf nu worden afspraken uit de Google Calendar naar CallPro gesynchroniseerd, en worden toekomstige afspraken die in CallPro zijn gemaakt naar deze Google calendar gesynchroniseerd.

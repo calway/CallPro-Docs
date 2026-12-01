@@ -251,7 +251,7 @@ Dit is een non-breaking database wijziging die nodig is om nog niet aangekondigd
 > Voor gebruikers die deze functionaliteit in dit vroege stadium al willen inzetten, neem contact op met j.bennink@calway.nl. 
 
 ### Changed
-- Gespreksopname audiospeler is uitgebreidt met weergave van een gesprekstranscriptie, een gesprekssamenvatting, en enkele per scriptdefinitei instelbare vraag- en antwoorden.
+- Gespreksopname audiospeler is uitgebreid met weergave van een gesprekstranscriptie, een gesprekssamenvatting, en enkele per scriptdefinitei instelbare vraag- en antwoorden.
 - De fulfilment validatie is aangepast om ook de nieuwe audio speler te gebruiken.
 
 ***

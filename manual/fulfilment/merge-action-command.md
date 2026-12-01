@@ -42,7 +42,7 @@ Excel.
 de reeds aanwezige regels in de betreffende sheet.
 
 #### Tekstbestand
-Het resultaat van de input template wordt geschreven naar de outputfile. Met de attribuut `append=yes` kan worden bepaald of een bestaand bestand wordt uitgebreidt, of overschreven. 
+Het resultaat van de input template wordt geschreven naar de outputfile. Met de attribuut `append=yes` kan worden bepaald of een bestaand bestand wordt uitgebreid, of overschreven. 
 
 De optionele `Encoding` attribuut geeft aan welke encoding wordt gebruikt om het output bestand te maken en te schrijven. Mogelijke encodings zijn:
 * utf-8 - Windows default

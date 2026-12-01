@@ -158,7 +158,7 @@ Alle overige bellen knoppen in het script laten alleen zien wat het resultaat is
 <tr class="odd">
 <td>FEATURE.CSS</td>
 <td>Memo</td>
-<td><strong>(Alleen voor intern gebruik)</strong> Deze variabele voegt extra css features toe die nog niet standaard door CallPro worden ondersteunt. In de toekomst komt hiervoor misschien een optie in de scriptdefinitie.<br />
+<td><strong>(Alleen voor intern gebruik)</strong> Deze variabele voegt extra css features toe die nog niet standaard door CallPro worden ondersteund. In de toekomst komt hiervoor misschien een optie in de scriptdefinitie.<br />
 Hier kunnen CSS opmaak codes worden geplaatst die bestaande opmaak overschrijven, of extra opmaak die in eigen html/css wordt gebruikt.</td>
 </tr>
 <tr class="even">
