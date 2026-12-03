@@ -30,7 +30,20 @@ Van de belpoging worden een aantal vaste velden geexporteerd. Er kan worden aang
 | * Sys_trunkid | * Sys_waitbegindatetime |
 | * Sys_callsetupdatetime | * Sys_callbegindatetime |
 | * Sys_callwrapupdatetime | * Sys_callenddatetime |
-| * Sys_righttoobjectstatus |
+| * Sys_righttoobjectstatus | * Sys_righttoobjectstatusname |
+| * Sys_createddatetime | * Sys_modifieddatetime |
+
+Als afspraken worden geexporteerd dan komen deze velden mee:
+
+|  |  | 
+| -- | -- |
+| * Sys_appid | * Sys_appstatusname |
+| * Sys_appbegindatetime | * Sys_appenddatetime|
+| * Sys_calendarid | * Sys_calendarname |
+| * Sys_createddatetime | * Sys_modifieddatetime | 
+| * Sys_externalcalendarmodifieddatetime | |
+| * Sys_latitude | * Sys_longitude |
+
 
 > Dit is een experimentele feature, bij vragen of aanvullende wensen laat het ons weten.
 
