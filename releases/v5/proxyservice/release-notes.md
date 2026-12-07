@@ -3,6 +3,12 @@ Dit zijn de Release Notes voor het ProxyService. Release Notes voor de overige o
 
 <br/>
 
+
+***
+## v5.0.26 - 2026-12-07
+### Added
+- Een nieuw endpoint `POST entry/upsert` voor de Entry om via een upsert een belopdracht te kunnen aanpassen of toevoegen zodat hier niet twee aparte calls voor nodig zijn.
+
 ***
 ## v5.0.25 - 2026-09-25
 ### Changed
