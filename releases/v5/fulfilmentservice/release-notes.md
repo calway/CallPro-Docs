@@ -2,9 +2,16 @@
 Dit zijn de Release Notes voor het Fulfilment service.  Release Notes voor de overige onderdelen van CallPro zijn [hier](/releases/v5/release-notes) te vinden.
 
 *** 
+## v5.1.1 - 2026-12-07
+### Changed
+- Verbetering van de webservice action logging. Sommige api's (Oracle) geven bij een error een html pagina terug. In de logging wordt hiervoor alle html, css, javascript verwijderd zodat er veel minder, en vooral nuttigere tekst wordt gelogd.
+- Fix voor een probleem met Webservice aanroepen die multipart formdata stuurden met bestandsinhoud. Dit werkte niet goed en leverde hoge cpu load doordat veel exceptions optraden en de binary file data in de logs terecht kwam.
+
+*** 
 ## v5.1.0 - 2025-11-05
+### Changed
 - Aanpassing in merge syntax. `source="file"` is nu als enige nodig en `innersource="file"` is verwijderd.
-- Aanpassing in hoe de EmailAction attachments bijvoegd. Met `source="file"` wordt aangegeven dat de attribuut parameter verwijst naar een file-on-disk, en niet naar de inhoud. Onderstaande zijn geldige manieren om een bestand bij te voegen. Dit bestand wordt niet verwerkt met fulfilment velden.
+- Aanpassing in hoe de EmailAction attachments bijvoegd. Met `source="file"` wordt aangegeven dat de attribuut parameter verwijst naar een file-on-disk, en niet naar de inhoud. Onderstaande zijn geldige manieren om een bestand bij te voegen. Dit bestand wordt **niet** verwerkt met fulfilment velden.
 
     ```xml
     <Attachment>%ENVIRONMENT.CURRENTDIRECTORY%/flag-nl.png</Attachment>
